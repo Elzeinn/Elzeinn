@@ -4,8 +4,9 @@ I work in **Store JotaDev**, focusing on **Fivem Script**. Here you'll find my p
 
 ## Currently
 
-- **Working as:** Fullstack Dev at Jota Dev.
-- **Working on:** Nothing.
+- **Working as:** Freelance Fullstack FiveM Developer (currently working with **JotaDev**).
+- **Previous:** Former Developer at **Prism Scripts** (left due to unresolved payment / scam issues).
+- **Working on:** Open to new projects & personal R&D.
 - **Learning:** C++ & Rust.
 
 ## Work & Projects
